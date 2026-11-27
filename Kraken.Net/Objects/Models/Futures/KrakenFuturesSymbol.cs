@@ -57,6 +57,11 @@ namespace Kraken.Net.Objects.Models.Futures
         [JsonPropertyName("lastTradingTime")]
         public DateTime? LastTradingTime { get; set; }
         /// <summary>
+        /// ["<c>makerProtectionMillis</c>"] Maker protection hold in milliseconds for liquidity-taking orders. Omitted when the market has no maker protection configured.
+        /// </summary>
+        [JsonPropertyName("makerProtectionMillis")]
+        public int? MakerProtectionMillis { get; set; }
+        /// <summary>
         /// ["<c>marginLevels</c>"] A list containing the margin schedules
         /// </summary>
         [JsonPropertyName("marginLevels")]
@@ -161,10 +166,5 @@ namespace Kraken.Net.Objects.Models.Futures
         /// </summary>
         [JsonPropertyName("numNonContractUnits")]
         public decimal NumNonContractUnits { get; set; }
-        /// <summary>
-        /// ["<c>makerProtectionMillis</c>"] Maker protection milliseconds
-        /// </summary>
-        [JsonPropertyName("makerProtectionMillis")]
-        public int? MakerProtectionMillis { get; set; }
     }
 }
